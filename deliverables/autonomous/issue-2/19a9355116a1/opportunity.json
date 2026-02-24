@@ -1,0 +1,18 @@
+{
+  "headline": "GitHub[Holender26/Scalp-bot]: multi-pozycje grid",
+  "url": "https://github.com/Holender26/Scalp-bot/issues/2",
+  "expected_usd": 10.0,
+  "strategy": "锁定明码 bounty；交付代码+run_log+sample_data，并准备自动交割链接。",
+  "raw_expected": "10.00 USD",
+  "bounty_literal": "10 USDT",
+  "source_line": "## 🚨 发现新商机：GitHub[Holender26/Scalp-bot]: multi-pozycje grid",
+  "kind": "automation_bot",
+  "difficulty": 1.0,
+  "score": 10.0,
+  "oid": "6b6b6dd8066250ff2ea48952c3037d9c120211236fd83a23c7ddf2140e6496b9",
+  "payout": {
+    "asset": "USDT",
+    "chain": "EVM",
+    "wallet": "0xF57503F99fA20b912200ed90D26d945093136ef5"
+  }
+}
