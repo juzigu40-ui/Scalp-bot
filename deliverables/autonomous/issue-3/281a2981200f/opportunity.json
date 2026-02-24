@@ -1,0 +1,18 @@
+{
+  "headline": "GitHub[Holender26/Scalp-bot]: grid_multi_paper.py",
+  "url": "https://github.com/Holender26/Scalp-bot/issues/3",
+  "expected_usd": 10.0,
+  "strategy": "锁定明码 bounty；交付代码+run_log+sample_data，并准备自动交割链接。",
+  "raw_expected": "10.00 USD",
+  "bounty_literal": "10 USDT",
+  "source_line": "## 🚨 发现新商机：GitHub[Holender26/Scalp-bot]: grid_multi_paper.py",
+  "kind": "automation_bot",
+  "difficulty": 1.0,
+  "score": 10.0,
+  "oid": "798f044bd3a41172b70dfdb91a60d2c2d3ca6833198e856da360996b95aea916",
+  "payout": {
+    "asset": "USDT",
+    "chain": "EVM",
+    "wallet": "0xF57503F99fA20b912200ed90D26d945093136ef5"
+  }
+}
